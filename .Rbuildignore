@@ -1,0 +1,9 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
+^\.github$
+^data-raw$
+^\.Renviron$
+^data$
+^.*--RAW\.rds$
+^tartan-phase1-prompt\.md$

@@ -1,0 +1,32 @@
+Package: tartan
+Title: Headless Tools for Survey Research Workflows
+Version: 0.0.0.9000
+Authors@R:
+    person("Larry", "Vincent", , "larrymvincent@gmail.com", role = c("aut", "cre", "cph"))
+Description: Takes a survey from raw platform export to analysis-ready
+    data. Pulls responses from 'Qualtrics', builds an editable codebook,
+    renames columns, and recodes response scales to labelled integers.
+    The package is headless: it sets no colors, fonts or table styles.
+License: MIT + file LICENSE
+URL: https://github.com/LarryVincent/tartan
+BugReports: https://github.com/LarryVincent/tartan/issues
+Depends:
+    R (>= 4.1)
+Imports:
+    cli,
+    dplyr,
+    haven,
+    labelled,
+    purrr,
+    qualtRics,
+    readr,
+    rlang,
+    stringr,
+    tibble
+Suggests:
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1

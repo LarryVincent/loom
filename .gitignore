@@ -1,0 +1,11 @@
+.Rproj.user
+*.Rproj
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# Credentials and survey data never belong in this repo
+.Renviron
+/data/
+*--RAW.rds
