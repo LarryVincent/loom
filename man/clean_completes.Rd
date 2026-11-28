@@ -30,9 +30,14 @@ names, before \code{\link[=build_codebook]{build_codebook()}}, and:
 \code{Q8_Selected_Choice_1} becomes \code{Q8_1};
 \item keeps finished responses, if \code{finished_only = TRUE};
 \item drops survey previews, tests and spam, if \code{drop_previews = TRUE};
-\item adds \code{doi}, the date of interview (the date of \code{StartDate} in the
-survey's time zone), and \code{loi}, the length of interview in minutes.
+\item adds \code{doi}, the date of interview, and \code{loi}, the length of interview
+in minutes.
 }
+
+\code{doi} is the date of \code{StartDate} in \code{StartDate}'s own time zone. qualtRics
+sets that to the R session's time zone unless \code{\link[=fetch_qualtrics]{fetch_qualtrics()}} is called
+with \code{time_zone = ...}, so the same response can land on a different date
+on a machine in another time zone. Pass \code{time_zone} to pin it.
 
 \code{Finished} and \code{Status} are understood whether they arrive as labels
 (\code{TRUE}, \code{"IP Address"}, \code{"Survey Preview"}) or as numeric codes (\code{1},

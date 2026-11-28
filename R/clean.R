@@ -8,8 +8,13 @@
 #'   `Q8_Selected_Choice_1` becomes `Q8_1`;
 #' * keeps finished responses, if `finished_only = TRUE`;
 #' * drops survey previews, tests and spam, if `drop_previews = TRUE`;
-#' * adds `doi`, the date of interview (the date of `StartDate` in the
-#'   survey's time zone), and `loi`, the length of interview in minutes.
+#' * adds `doi`, the date of interview, and `loi`, the length of interview
+#'   in minutes.
+#'
+#' `doi` is the date of `StartDate` in `StartDate`'s own time zone. qualtRics
+#' sets that to the R session's time zone unless [fetch_qualtrics()] is called
+#' with `time_zone = ...`, so the same response can land on a different date
+#' on a machine in another time zone. Pass `time_zone` to pin it.
 #'
 #' `Finished` and `Status` are understood whether they arrive as labels
 #' (`TRUE`, `"IP Address"`, `"Survey Preview"`) or as numeric codes (`1`,

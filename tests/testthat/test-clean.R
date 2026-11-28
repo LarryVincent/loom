@@ -33,7 +33,7 @@ test_that("clean_completes adds doi and loi", {
   expect_identical(labelled::var_label(out$loi), "Length of interview (minutes)")
 })
 
-test_that("doi uses the survey's time zone, not UTC", {
+test_that("doi uses StartDate's own time zone, not UTC", {
   df <- tibble::tibble(
     StartDate = as.POSIXct("2026-03-01 23:30:00", tz = "America/Los_Angeles"),
     `Duration (in seconds)` = 300,
