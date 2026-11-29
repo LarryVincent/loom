@@ -1,0 +1,14 @@
+.Rproj.user
+*.Rproj
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# Credentials and survey data never belong in this repo
+.Renviron
+/data/
+*--RAW.rds
+
+# Project brief: names client projects, and this repo is public
+tartan-phase1-prompt.md
