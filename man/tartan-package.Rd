@@ -17,11 +17,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Larry Vincent \email{larrymvincent@gmail.com} [copyright holder]
+\strong{Maintainer}: Larry Vincent \email{r@profvincent.com} [copyright holder]
 
 Authors:
 \itemize{
-  \item Larry Vincent \email{larrymvincent@gmail.com} [copyright holder]
+  \item Larry Vincent \email{r@profvincent.com} [copyright holder]
 }
 
 }
