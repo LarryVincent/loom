@@ -6,4 +6,4 @@
 ^\.Renviron$
 ^data$
 ^.*--RAW\.rds$
-^tartan-phase1-prompt\.md$
+^(tartan|loom)-phase[0-9]-prompt\.md$

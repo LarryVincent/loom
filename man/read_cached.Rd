@@ -22,7 +22,7 @@ are re-attached as the \code{"questions"} and \code{"column_map"} attributes.
 }
 \examples{
 # Cache the synthetic pull in a temporary directory, then read it back.
-dir <- tempfile("tartan-")
+dir <- tempfile("loom-")
 dir.create(dir)
 saveRDS(example_survey(), file.path(dir, "SV_example--RAW.rds"))
 

@@ -1,16 +1,16 @@
-# tartan
+# loom
 
 **A headless R toolkit for survey research.**
 
-tartan takes a survey from raw platform export to analysis-ready data and tidy results. It pulls responses from Qualtrics, builds an editable codebook, recodes response scales, flags data-quality problems, and runs the analyses that come up on nearly every study: top-box scores, NPS, crosstabs and significance tests, driver models, segmentation.
+loom takes a survey from raw platform export to analysis-ready data and tidy results. It pulls responses from Qualtrics, builds an editable codebook, recodes response scales, flags data-quality problems, and runs the analyses that come up on nearly every study: top-box scores, NPS, crosstabs and significance tests, driver models, segmentation.
 
-It does not decide how anything looks. tartan is the model-and-controller layer of the workflow. Presentation lives in sibling projects: [Tweed](https://github.com/LarryVincent/tweed) for long-form HTML reports, [Twill](https://github.com/LarryVincent/twill) for revealjs decks, and a separate theme package for ggplot2 and tinytable styling.
+It does not decide how anything looks. loom is the model-and-controller layer of the workflow. Presentation lives in sibling projects: [Tweed](https://github.com/LarryVincent/tweed) for long-form HTML reports, [Twill](https://github.com/LarryVincent/twill) for revealjs decks, and [maison](https://github.com/LarryVincent/maison) for ggplot2 and tinytable styling.
 
 > **Status: pre-alpha, phase 1 built.** Import, codebook and recode work and are tested (see the Quick start). Data quality, analysis and plots are still to come. Nothing here is on CRAN, and function names may change until v0.1.
 
 ## Why
 
-Survey projects repeat themselves. The same steps get copied from one project folder to the next: download, rename columns, recode Likert labels to numbers, drop incompletes, compute top-2 box, crosstab by segment. Each copy drifts a little, and each fix lands in one project only. tartan is the one maintained copy.
+Survey projects repeat themselves. The same steps get copied from one project folder to the next: download, rename columns, recode Likert labels to numbers, drop incompletes, compute top-2 box, crosstab by segment. Each copy drifts a little, and each fix lands in one project only. loom is the one maintained copy.
 
 ## Principles
 
@@ -24,7 +24,7 @@ Survey projects repeat themselves. The same steps get copied from one project fo
 
 ```r
 # install.packages("remotes")
-remotes::install_github("LarryVincent/tartan")
+remotes::install_github("LarryVincent/loom")
 ```
 
 ## Quick start
@@ -32,7 +32,7 @@ remotes::install_github("LarryVincent/tartan")
 Phase 1 covers the path from Qualtrics to labelled, analysis-ready data:
 
 ```r
-library(tartan)
+library(loom)
 
 qualtrics_auth()                      # reads QUALTRICS_API_KEY and QUALTRICS_BASE_URL
 
@@ -66,7 +66,7 @@ To try the workflow without a Qualtrics account, swap the fetch for `example_sur
 
 ## Data and privacy
 
-tartan never ships survey data. All examples and tests use a synthetic, Qualtrics-shaped fixture. By default, `fetch_qualtrics()` strips respondent names, email addresses, IP addresses and location coordinates at import. Keep API keys in `.Renviron` and out of version control.
+loom never ships survey data. All examples and tests use a synthetic, Qualtrics-shaped fixture. By default, `fetch_qualtrics()` strips respondent names, email addresses, IP addresses and location coordinates at import. Keep API keys in `.Renviron` and out of version control.
 
 ## License
 

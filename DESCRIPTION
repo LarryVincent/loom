@@ -1,4 +1,4 @@
-Package: tartan
+Package: loom
 Title: Headless Tools for Survey Research Workflows
 Version: 0.0.0.9000
 Authors@R:
@@ -8,8 +8,8 @@ Description: Takes a survey from raw platform export to analysis-ready
     renames columns, and recodes response scales to labelled integers.
     The package is headless: it sets no colors, fonts or table styles.
 License: MIT + file LICENSE
-URL: https://github.com/LarryVincent/tartan
-BugReports: https://github.com/LarryVincent/tartan/issues
+URL: https://github.com/LarryVincent/loom
+BugReports: https://github.com/LarryVincent/loom/issues
 Depends:
     R (>= 4.1)
 Imports:

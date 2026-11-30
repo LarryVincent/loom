@@ -261,7 +261,7 @@ recode_scale <- function(x, scale) {
         "{length(unmatched)} response label{?s} {?is/are} not on the scale: {.val {unmatched}}.",
         i = "Scale labels: {.val {names(scale)}}."
       ),
-      class = "tartan_error_unmatched_label"
+      class = "loom_error_unmatched_label"
     )
   }
 
