@@ -56,7 +56,7 @@ qualtrics_auth <- function(api_key = Sys.getenv("QUALTRICS_API_KEY"),
 #'
 #' Responses are always pulled with `label = TRUE`, `convert = FALSE`,
 #' `add_column_map = TRUE` and `add_var_labels = TRUE`, because the rest of
-#' tartan (the codebook and [recode_scale()]) expects text labels.
+#' loom (the codebook and [recode_scale()]) expects text labels.
 #'
 #' @section How the metadata is attached:
 #' The returned data frame carries two attributes: `"questions"` (the question
@@ -100,7 +100,7 @@ fetch_qualtrics <- function(survey_id, dir = "data/raw", strip_pii = TRUE, ...) 
   if (length(clash) > 0) {
     cli::cli_abort(c(
       "{.fn fetch_qualtrics} sets {.arg {clash}} itself; it cannot be overridden.",
-      i = "tartan needs text labels, a column map and variable labels to build the codebook."
+      i = "loom needs text labels, a column map and variable labels to build the codebook."
     ))
   }
 
@@ -149,7 +149,7 @@ fetch_qualtrics <- function(survey_id, dir = "data/raw", strip_pii = TRUE, ...) 
 #' @export
 #' @examples
 #' # Cache the synthetic pull in a temporary directory, then read it back.
-#' dir <- tempfile("tartan-")
+#' dir <- tempfile("loom-")
 #' dir.create(dir)
 #' saveRDS(example_survey(), file.path(dir, "SV_example--RAW.rds"))
 #'
@@ -246,7 +246,7 @@ pii_cols <- function() {
 
 #' A synthetic Qualtrics pull
 #'
-#' Returns the small, entirely made-up survey that ships with tartan. It has
+#' Returns the small, entirely made-up survey that ships with loom. It has
 #' the shape of a [fetch_qualtrics()] result with `strip_pii = FALSE`: about
 #' 60 responses, the usual Qualtrics metadata columns, an agree matrix with
 #' display-order columns, a loop-and-merge pair, an NPS item, a multi-select,
@@ -263,7 +263,7 @@ pii_cols <- function() {
 #' head(names(raw), 10)
 example_survey <- function() {
   path <- function(stem) {
-    system.file("extdata", paste0("fixture-", stem, ".rds"), package = "tartan", mustWork = TRUE)
+    system.file("extdata", paste0("fixture-", stem, ".rds"), package = "loom", mustWork = TRUE)
   }
   raw <- readr::read_rds(path("raw"))
   attr(raw, "questions") <- readr::read_rds(path("questions"))

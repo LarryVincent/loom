@@ -1,4 +1,8 @@
-# tartan 0.0.0.9000
+# loom 0.0.0.9000
+
+* Renamed from tartan to loom. Install with
+  `remotes::install_github("LarryVincent/loom")` and load with `library(loom)`.
+  The unmatched-label error class is now `loom_error_unmatched_label`.
 
 ## Import
 

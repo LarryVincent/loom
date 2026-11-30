@@ -53,8 +53,8 @@ test_that("recode_scale matches the whole label, not the first word", {
 
 test_that("recode_scale trims whitespace but is otherwise exact", {
   expect_equal(as.integer(recode_scale(c("  Yes", "No  ", " Yes "), "yes_no")), c(1L, 0L, 1L))
-  expect_error(recode_scale("yes", "yes_no"), class = "tartan_error_unmatched_label")
-  expect_error(recode_scale("", "yes_no"), class = "tartan_error_unmatched_label")
+  expect_error(recode_scale("yes", "yes_no"), class = "loom_error_unmatched_label")
+  expect_error(recode_scale("", "yes_no"), class = "loom_error_unmatched_label")
 })
 
 test_that("recode_scale lists every unmatched label", {
@@ -170,7 +170,7 @@ test_that("apply_scales names the column when a label does not match", {
 
   err <- expect_error(apply_scales(raw, cb), "Can't recode column")
   expect_match(conditionMessage(err), "Q3")
-  expect_s3_class(err$parent, "tartan_error_unmatched_label")
+  expect_s3_class(err$parent, "loom_error_unmatched_label")
 })
 
 test_that("apply_scales errors on missing columns and bad arguments", {

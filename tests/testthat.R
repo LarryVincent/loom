@@ -7,6 +7,6 @@
 # * https://testthat.r-lib.org/articles/special-files.html
 
 library(testthat)
-library(tartan)
+library(loom)
 
-test_check("tartan")
+test_check("loom")

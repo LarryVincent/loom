@@ -35,7 +35,7 @@ survey, and saves all three in \code{dir}:
 
 Responses are always pulled with \code{label = TRUE}, \code{convert = FALSE},
 \code{add_column_map = TRUE} and \code{add_var_labels = TRUE}, because the rest of
-tartan (the codebook and \code{\link[=recode_scale]{recode_scale()}}) expects text labels.
+loom (the codebook and \code{\link[=recode_scale]{recode_scale()}}) expects text labels.
 }
 \section{How the metadata is attached}{
 

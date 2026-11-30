@@ -10,7 +10,7 @@ example_survey()
 A tibble.
 }
 \description{
-Returns the small, entirely made-up survey that ships with tartan. It has
+Returns the small, entirely made-up survey that ships with loom. It has
 the shape of a \code{\link[=fetch_qualtrics]{fetch_qualtrics()}} result with \code{strip_pii = FALSE}: about
 60 responses, the usual Qualtrics metadata columns, an agree matrix with
 display-order columns, a loop-and-merge pair, an NPS item, a multi-select,
