@@ -70,4 +70,4 @@ loom never ships survey data. All examples and tests use a synthetic, Qualtrics-
 
 ## License
 
-MIT © Larry Vincent
+MIT © Laurence Vincent
