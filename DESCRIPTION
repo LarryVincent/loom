@@ -2,7 +2,7 @@ Package: loom
 Title: Headless Tools for Survey Research Workflows
 Version: 0.0.0.9000
 Authors@R:
-    person("Larry", "Vincent", , "r@profvincent.com", role = c("aut", "cre", "cph"))
+    person("Laurence", "Vincent", , "r@profvincent.com", role = c("aut", "cre", "cph"))
 Description: Takes a survey from raw platform export to analysis-ready
     data. Pulls responses from 'Qualtrics', builds an editable codebook,
     renames columns, and recodes response scales to labelled integers.
